@@ -320,6 +320,10 @@ Mount detection only looks at genuine network shares mounted under `/Volumes`. m
 
 When a share *newly* enters an attention state — a genuine duplicate, a wrong-path mount, or a `/Volumes` name conflict — SMB Connect posts a single, quiet macOS notification so you are told without having to open the popover. macOS asks for notification permission the first time the app runs; you can change it later in System Settings → Notifications → SMB Connect.
 
+The notification is sent once, when the share enters that state, not again while it stays there. A share mounted on a slower path while its preferred path is back (**Reconnect on Preferred Network**) counts, so if you leave it there you are told only the first time.
+
+**Settings → General** shows whether macOS currently allows SMB Connect's notifications. It shows one of four states: allowed; allowed with the alert style set to None, so notices only reach Notification Center; off in System Settings, so every notice is dropped and only the menu bar badge shows a problem; or not decided yet. **Notification Settings…** opens System Settings at SMB Connect, and **Send Test** posts a test notice. The row updates when you return from System Settings. Each launch also writes `notification permission: …` to the app log, so a diagnostics export shows it.
+
 ### Volume Name Conflict
 
 The app found a local file or folder in `/Volumes` that already uses the share’s mount name.

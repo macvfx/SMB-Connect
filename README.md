@@ -1,6 +1,6 @@
 # SMB Connect
 
-`v0.7.9` current beta · `macOS 14+` · `SwiftUI` · `Menu Bar + Dock Utility`
+`v0.7.10` current beta · `macOS 14+` · `SwiftUI` · `Menu Bar + Dock Utility`
 
 SMB Connect mounts SMB shares on macOS with awareness of preferred, fallback, and remote-reachability network paths such as `10GbE`, `1GbE`, `25GbE`, `100GbE`, and VPN/custom endpoints.
 
@@ -19,6 +19,7 @@ Newest first. SMB Connect is designed for environments where users regularly con
 multiple storage targets, and each release works towards that.
 
 
+- *NEW* v0.7.10 beta (build 38) -- Settings › General shows whether macOS allows SMB Connect's notifications, with buttons to open Notification Settings and send a test. If they are off, the one-time attention notice (for example Reconnect on Preferred Network) is dropped and only the menu bar badge shows a problem.
 - *NEW* v0.7.9 beta (build 37) -- Connect All now says why it is greyed out: a line under the buttons in the menu bar popup, and a tooltip in the Dock app, naming the cause (for example Only use preferred network, or no path to the server).
 - *NEW* v0.7.9 beta (build 36) -- Blocks preferred storage addresses when macOS routes them through Wi-Fi instead of matching wired Ethernet, and refreshes promptly after network changes and wake.
 
